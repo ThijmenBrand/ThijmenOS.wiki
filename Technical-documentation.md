@@ -14,3 +14,6 @@ the application window communicates to the underlaying process through a message
 A message queue namespace is the idenfitication of a particular message queue, a process can create different message queues that live on different namespaces, this is in order to seperate messages from different communications.
 
 Then there is the global namespace which is used by the system to communicate to the process and is created upon process creation. in order to read messages from this namespace you do not need to provide a namespace.
+
+### DLL
+I want it too. A file with code that is loaded into memory and which programs then can use. Such as a dialog box or some other thing.
